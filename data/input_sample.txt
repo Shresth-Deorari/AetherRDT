@@ -1,0 +1,22 @@
+This is a sample file for testing the RDT protocol implementation.
+
+The file contains various types of data to test the reliability and performance
+of the packet transmission system:
+
+1. Text data with different character sets
+2. Numbers: 1234567890
+3. Special characters: !@#$%^&*()_+-=[]{}|;:,.<>?
+4. Unicode characters: αβγδε ñáéíóú 中文测试
+
+Performance testing data:
+- File size: Small test file
+- Expected behavior: Should transfer reliably with minimal retransmissions
+- RTT measurement: Each packet should have timestamp for RTT calculation
+
+This sample demonstrates the RDT protocol's ability to handle:
+✓ Packet ordering
+✓ Error detection and correction
+✓ Congestion control
+✓ Adaptive timeout management
+
+End of sample file.
